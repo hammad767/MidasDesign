@@ -27,6 +27,11 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-
-include(":androidApp")
 include(":shared")
+
+// Only include the catalog app when building standalone.
+// When consumed as a composite build (git submodule), gradle.parent != null
+// and :androidApp is excluded entirely from the build graph.
+if (gradle.parent == null) {
+    include(":androidApp")
+}
