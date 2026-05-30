@@ -102,7 +102,6 @@ fun TooltipDemo() {
                 x += lineWidth + gap
             }
         }
-
         Tooltip(hazeState = hazeState)
     }
 }
