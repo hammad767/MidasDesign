@@ -40,16 +40,16 @@ kotlin {
 
     sourceSets {
         androidMain.dependencies {
-            implementation(compose.components.uiToolingPreview)
+            implementation("org.jetbrains.compose.ui:ui-tooling-preview:1.11.0")
         }
         commonMain.dependencies {
-            implementation(compose.runtime)
-            implementation(compose.foundation)
-            implementation(compose.material3)
-            implementation(compose.ui)
-            implementation(compose.components.resources)
-            implementation(compose.components.uiToolingPreview)
-            implementation(compose.materialIconsExtended)
+            implementation("org.jetbrains.compose.runtime:runtime:1.11.0")
+            implementation("org.jetbrains.compose.foundation:foundation:1.11.0")
+            implementation("org.jetbrains.compose.material3:material3:1.9.0")
+            implementation("org.jetbrains.compose.ui:ui:1.11.0")
+            implementation("org.jetbrains.compose.components:components-resources:1.11.0")
+            implementation("org.jetbrains.compose.ui:ui-tooling-preview:1.11.0")
+            implementation("org.jetbrains.compose.material:material-icons-extended:1.7.3")
             implementation("dev.chrisbanes.haze:haze:1.7.2")
             implementation("dev.chrisbanes.haze:haze-materials:1.7.2")
         }
